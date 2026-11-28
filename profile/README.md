@@ -9,7 +9,7 @@ I started Committed Sins to give my (side) projects a home.
 
 ## Project areas
 
-The table below defines the project directory on [committedsins.dev](https://committedsins.dev/#projects). A GitHub topic selects public repositories. Use `-` for a curated list. The site checks for updates hourly, including new areas and releases.
+The table below defines the project directory on [committedsins.dev](https://committedsins.dev/#projects). A GitHub topic selects public repositories. The site checks for updates hourly, including new areas and releases.
 
 Rows appear in table order. Choose a slug from the title when adding an area, then keep the slug when renaming it so existing links continue to work.
 
@@ -17,8 +17,15 @@ Rows appear in table order. Choose a slug from the title when adding an area, th
 | --- | --- | --- |
 | obsidian-plugin | Obsidian plugins | obsidian-plugins |
 | minecraft | Minecraft | minecraft |
+| game | Games | games |
 | website | Sites | sites |
 | file-annotations | Useful tools | useful-tools |
+
+## Featured projects
+
+| Area slug | Title | Summary | URL |
+| --- | --- | --- | --- |
+| games | Starfight | A passion project I’m building with my son. | - |
 
 <!--
 Project metadata for committedsins.dev. Keep the headings and table format so
